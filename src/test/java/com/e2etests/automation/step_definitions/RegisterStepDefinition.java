@@ -81,21 +81,5 @@ public class RegisterStepDefinition {
 
 
 
-
-	@When("je clique sur le bouton register")
-	public void jeCliqueSurLeBoutonRegister() {
-		registerPage.clickbtnregister();
-	}
-	@When("je saisie data dans le champs username {string}")
-	public void jeSaisieDataDansLeChampsUsername(String name) {
-		registerPage.fillUserName(name);
-	}
-	@When("je saisie data dans le champs lastname {string}")
-	public void jeSaisieDataDansLeChampsLastname(String last) {
-		registerPage.fillLastName(last);
-	}
-
-
-
 	
 }

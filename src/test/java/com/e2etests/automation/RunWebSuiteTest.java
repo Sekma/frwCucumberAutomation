@@ -12,7 +12,8 @@ import static io.cucumber.junit.CucumberOptions.SnippetType.CAMELCASE;
 		plugin = {"pretty", "html:target/cucumber-report.html"},
 		//tags = ("@connexion"),
 		//tags = ("@register"),
-				tags = ("@tag2"),
+		//tags = ("@register-outline"),
+		tags = "",
 		//glue = {"com.e2etests.automation.step_definitions"},
 		monochrome = true,
 		snippets = CAMELCASE
